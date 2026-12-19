@@ -3,14 +3,15 @@ import { ArrowDown, Menu, X, Instagram, MessageCircle, MapPin } from 'lucide-rea
 import { PRO, IMAGES, GRUPOS, TRAT, wa, ig, maps } from '../data/content'
 import { Btn, Img, Motif } from './ui'
 
-const LINKS = [['Filosofia', '#filosofia'], ['Sobre', '#sobre'], ['Tratamentos', '#tratamentos'], ['Atendimento', '#atendimento']]
+// Os links começam com / para funcionarem também a partir da página de produtos.
+const LINKS = [['Filosofia', '/#filosofia'], ['Sobre', '/#sobre'], ['Tratamentos', '/#tratamentos'], ['Atendimento', '/#atendimento'], ['Produtos', '/produtos']]
 
 export function Nav() {
   const [open, setOpen] = useState(false)
   return (
     <header className="fixed inset-x-0 top-0 z-50 bg-ivory/90 backdrop-blur">
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-5 md:px-10">
-        <a href="#top" aria-label={PRO.nome}><img src="/marca-horizontal-preta.png" alt={PRO.nome} className="h-10 w-auto" /></a>
+        <a href="/#top" aria-label={PRO.nome}><img src="/marca-horizontal-preta.png" alt={PRO.nome} className="h-10 w-auto" /></a>
         <nav className="hidden items-center gap-9 text-sm md:flex">
           {LINKS.map(([l, h]) => <a key={h} href={h} className="underline-offset-8 hover:underline">{l}</a>)}
           <a href={wa()} target="_blank" rel="noopener noreferrer" className="bg-mata px-5 py-2.5 text-ivory transition-colors hover:bg-cereja">Agendar</a>
@@ -147,6 +148,26 @@ export function Atendimento() {
           </li>
         ))}
       </ol>
+    </section>
+  )
+}
+
+export function ProdutosChamada() {
+  return (
+    <section id="produtos" className="bg-salvia/30 py-24 md:py-32">
+      <div className="mx-auto grid max-w-7xl items-end gap-10 px-5 md:grid-cols-12 md:px-10">
+        <div className="md:col-span-7">
+          <p className="mb-4 text-sm text-oliva">Cuidado em casa</p>
+          <h2 className="font-serif text-4xl font-light leading-tight md:text-6xl">O cuidado continua depois do atendimento.</h2>
+        </div>
+        <div className="md:col-span-4 md:col-start-9">
+          <p className="text-lg leading-relaxed">Dermocosméticos e kits por tipo de pele, para manter a rotina em casa. Peça pelo WhatsApp.</p>
+          <a href="/produtos" className="group relative mt-8 inline-flex items-center gap-3 overflow-hidden border border-mata bg-mata px-7 py-4 text-[15px] font-medium text-ivory">
+            <span className="absolute inset-0 -translate-x-full bg-cereja transition-transform duration-500 ease-out group-hover:translate-x-0" />
+            <span className="relative">Ver produtos</span>
+          </a>
+        </div>
+      </div>
     </section>
   )
 }
