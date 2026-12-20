@@ -1,7 +1,15 @@
 export default {
   content: ['./index.html', './src/**/*.{js,jsx}'],
   theme: { extend: {
-    colors: { ivory:'#F1F0E6', mata:'#1F2C25', salvia:'#9DB09A', oliva:'#59633A', areia:'#DCCCAE', cereja:'#7B2E3B' },
-    fontFamily: { serif:['Newsreader','Georgia','serif'], sans:['"Hanken Grotesk"','system-ui','sans-serif'] }
-  } }
+    colors: {
+      vinho: '#4A1020',     // cor principal, fundos fortes
+      tinta: '#24070F',     // texto e rodapé
+      blush: '#F1D9D1',     // rosé claro, fundos e texto sobre vinho
+      porcelana: '#FBF3F0', // fundo claro
+      rose: '#D4B2A7',      // rosé da marca
+      taupe: '#7A6258',     // taupe da marca escurecido para texto pequeno
+      ouro: '#C8A15A',      // dourado, só em detalhes
+    },
+    fontFamily: { serif: ['"Bodoni Moda"', 'Didot', 'Georgia', 'serif'], sans: ['Jost', 'system-ui', 'sans-serif'] },
+  } },
 }
