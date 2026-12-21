@@ -319,6 +319,7 @@ export function ProdutosChamada() {
           return (
             <motion.article key={k.nome} initial={{ opacity: 0, y: 60 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, margin: '-5% 0px' }} transition={{ duration: 1, ease: EASE, delay: i * 0.08 }}
               className="group flex w-[82%] shrink-0 snap-start flex-col rounded-t-[999px] bg-blush px-8 pb-8 pt-16 text-tinta transition-transform duration-500 hover:-translate-y-2 sm:w-[46%] lg:w-[30%]">
+              <Img src={k.foto} alt={k.nome} className="arch -mt-8 mb-6 aspect-[4/3] w-full" />
               <p className="text-center text-sm text-taupe">{k.nota}</p>
               <p className="display mt-3 text-center text-6xl text-vinho">{brl(k.preco)}</p>
               {cheio > k.preco && <p className="mt-1 text-center text-sm text-taupe">de <span className="line-through">{brl(cheio)}</span></p>}

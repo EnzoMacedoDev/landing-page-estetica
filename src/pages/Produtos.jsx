@@ -23,6 +23,7 @@ function KitCard({ k }) {
   const cheio = precoCheio(k)
   return (
     <article className="flex flex-col rounded-[1.75rem] bg-porcelana p-8">
+      <Img src={k.foto} alt={k.nome} className="mb-6 aspect-[4/3] w-full rounded-2xl" />
       <p className="flex items-center gap-2 text-sm text-taupe"><Gift size={16} strokeWidth={1.6} />{k.nota}</p>
       <h3 className="display mt-3 text-3xl text-vinho">{k.nome}</h3>
       <ul className="mt-5 flex-1 space-y-2 border-t border-vinho/15 pt-4 text-base text-tinta/85">
