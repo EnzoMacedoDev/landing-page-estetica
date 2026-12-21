@@ -51,7 +51,7 @@ export const PRODUTOS = [
 ]
 
 // Kits sem desconto: o preço de cada kit é a soma dos preços cheios dos itens (calculado abaixo).
-// Os 5 primeiros foram aprovados pela Emidia em 19/12/2026; os 3 últimos entraram em 21/12/2026.
+// Os 5 primeiros foram aprovados pela Emidia em 19/12/2026; os outros entraram em 21/12/2026.
 // Antes de criar ou mudar um kit, confira na planilha do consignado se tem unidade livre de cada item.
 const KITS_BASE = [
   { nome: 'Kit Acne completo', nota: 'Para pele oleosa e com acne',
@@ -62,6 +62,8 @@ const KITS_BASE = [
     itens: ['Reverse AH 30g', 'Peptídeo bioestimulador', 'Hyaluronic com cor FPS 50'] },
   { nome: 'Kit Vitamina C', nota: 'Rotina completa da linha Vitamina C',
     itens: ['Sabonete Vitamina C 130ml', 'Hydra Vit C 50g', 'Sérum Vit C', 'Fluido finalizador Vitamina C FPS 50'] },
+  { nome: 'Kit Niacinamida', nota: 'Rotina completa da linha Niacinamida',
+    itens: ['Sabonete Niacinamida 130ml', 'Booster noturno 10% Niacinamida', 'Fluido finalizador Niacinamida FPS 50'] },
   { nome: 'Kit Rotina básica', nota: 'Limpar, hidratar e proteger',
     itens: ['Sabonete Dermopurificante 130ml', 'Hydra Face 50g', 'Protetor FPS 50'] },
   { nome: 'Presente rosto', nota: 'Para presentear',
