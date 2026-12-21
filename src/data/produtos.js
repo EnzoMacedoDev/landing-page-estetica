@@ -50,21 +50,30 @@ export const PRODUTOS = [
   { nome: 'Firmador colo e pescoço 50g', marca: ET, cat: 'Corpo e mãos', preco: 73 },
 ]
 
-// Kits aprovados pela Emidia em 19/12/2026. O preço cheio é calculado pela soma dos itens.
-export const KITS = [
-  { nome: 'Kit Acne completo', nota: 'Para pele oleosa e com acne', preco: 459,
+// Kits sem desconto: o preço de cada kit é a soma dos preços cheios dos itens (calculado abaixo).
+// Os 5 primeiros foram aprovados pela Emidia em 19/12/2026; os 3 últimos entraram em 21/12/2026.
+// Antes de criar ou mudar um kit, confira na planilha do consignado se tem unidade livre de cada item.
+const KITS_BASE = [
+  { nome: 'Kit Acne completo', nota: 'Para pele oleosa e com acne',
     itens: ['Sabonete antiacne 130ml', 'Sérum antiacne', 'Gel antioleosidade 30g', 'Fluido finalizador Antioleosidade FPS 50'] },
-  { nome: 'Kit Sensível completo', nota: 'Para pele sensível', preco: 259,
+  { nome: 'Kit Sensível completo', nota: 'Para pele sensível',
     itens: ['Sabonete Peles sensíveis 130ml', 'Hidratante peles sensíveis 30g', 'Água micelar 200ml'] },
-  { nome: 'Kit Anti-idade premium', nota: 'Rotina anti-idade', preco: 409,
+  { nome: 'Kit Anti-idade premium', nota: 'Rotina anti-idade',
     itens: ['Reverse AH 30g', 'Peptídeo bioestimulador', 'Hyaluronic com cor FPS 50'] },
-  { nome: 'Presente rosto', nota: 'Para presentear', preco: 139,
+  { nome: 'Kit Vitamina C', nota: 'Rotina completa da linha Vitamina C',
+    itens: ['Sabonete Vitamina C 130ml', 'Hydra Vit C 50g', 'Sérum Vit C', 'Fluido finalizador Vitamina C FPS 50'] },
+  { nome: 'Kit Rotina básica', nota: 'Limpar, hidratar e proteger',
+    itens: ['Sabonete Dermopurificante 130ml', 'Hydra Face 50g', 'Protetor FPS 50'] },
+  { nome: 'Presente rosto', nota: 'Para presentear',
     itens: ['Hydra Face 50g', 'Protetor FPS 30'] },
-  { nome: 'Presente mãos e pés', nota: 'Para presentear', preco: 85,
+  { nome: 'Presente corpo', nota: 'Para presentear',
+    itens: ['Hidratante de Romã 140g', 'Ômega 7 180g', 'Firmador colo e pescoço 50g'] },
+  { nome: 'Presente mãos e pés', nota: 'Para presentear',
     itens: ['Hidratante de mãos Pistache 50g', 'Amolié (pés) 50g'] },
 ]
 
 const porNome = Object.fromEntries(PRODUTOS.map((p) => [p.nome, p]))
 export const precoCheio = (kit) => kit.itens.reduce((s, n) => s + (porNome[n]?.preco ?? 0), 0)
+export const KITS = KITS_BASE.map((k) => ({ ...k, preco: precoCheio(k) }))
 
 export const brl = (v) => v.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL', minimumFractionDigits: 0, maximumFractionDigits: 2 })

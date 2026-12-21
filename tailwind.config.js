@@ -10,6 +10,6 @@ export default {
       taupe: '#7A6258',     // taupe da marca escurecido para texto pequeno
       ouro: '#C8A15A',      // dourado, só em detalhes
     },
-    fontFamily: { serif: ['"Bodoni Moda"', 'Didot', 'Georgia', 'serif'], sans: ['Jost', 'system-ui', 'sans-serif'] },
+    fontFamily: { serif: ['"Playfair Display"', 'Georgia', 'serif'], sans: ['"DM Sans"', 'system-ui', 'sans-serif'] },
   } },
 }

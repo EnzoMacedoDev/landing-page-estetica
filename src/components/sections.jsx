@@ -25,7 +25,7 @@ export function Nav() {
       className="fixed inset-x-0 top-0 z-50 border-b border-blush/10 bg-vinho/90 text-blush backdrop-blur-md">
       <div className={`${wrap} flex h-[4.5rem] items-center justify-between`}>
         <a href="/#top" aria-label={`${PRO.nome}, início`}><img src="/marca-horizontal-branca.png" alt={PRO.nome} className="h-10 w-auto" /></a>
-        <nav className="hidden items-center gap-8 text-[15px] lg:flex">
+        <nav className="hidden items-center gap-8 text-base lg:flex">
           {LINKS.map(([l, h]) => (
             <a key={h} href={h} className="group relative text-blush/75 transition-colors hover:text-blush">
               {l}<span className="absolute -bottom-1 left-0 h-px w-full origin-left scale-x-0 bg-ouro transition-transform duration-500 group-hover:scale-x-100" />
@@ -68,7 +68,7 @@ export function Hero() {
     <section id="top" ref={ref} className="relative overflow-hidden bg-vinho text-blush">
       <div className={`${wrap} grid min-h-[100svh] items-center gap-12 pb-14 pt-28 md:grid-cols-12 md:pt-32`}>
         <motion.div style={{ y: textY }} className="relative z-10 md:col-span-7">
-          <motion.p className="mb-8 text-[15px] text-rose" initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: D, duration: 1 }}>
+          <motion.p className="mb-8 text-base text-rose" initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: D, duration: 1 }}>
             {PRO.nome}, {PRO.titulo.toLowerCase()} em {PRO.cidade.split(',')[0]}
           </motion.p>
           <h1 className="display text-[clamp(3.1rem,7.4vw,7.6rem)] font-normal leading-[.92]">
@@ -77,12 +77,12 @@ export function Hero() {
             <Line delay={D + 0.25}><span className="italic text-rose">a pele é ouvida.</span></Line>
           </h1>
           <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: D + 0.55, duration: 1, ease: EASE }}>
-            <p className="mt-8 max-w-md text-lg font-light leading-relaxed text-blush/80">
+            <p className="mt-8 max-w-md text-lg leading-relaxed text-blush/80">
               Cada pele tem uma história. O cuidado começa por uma avaliação individual e segue o que a ciência e a sua pele indicam.
             </p>
             <div className="mt-10 flex flex-wrap items-center gap-x-8 gap-y-5">
               <Magnetic><Btn href={wa()} tone="ouro" icon={MessageCircle}>Agendar avaliação</Btn></Magnetic>
-              <a href="#tratamentos" className="group relative pb-1 text-[15px]">
+              <a href="#tratamentos" className="group relative pb-1 text-base">
                 Conhecer os tratamentos<span className="absolute bottom-0 left-0 h-px w-full bg-rose/50" /><span className="absolute bottom-0 left-0 h-px w-full origin-left scale-x-0 bg-blush transition-transform duration-500 group-hover:scale-x-100" />
               </a>
             </div>
@@ -306,7 +306,7 @@ export function ProdutosChamada() {
             <Line inView>O cuidado continua</Line>
             <Line inView delay={0.1}><span className="italic text-rose">em casa.</span></Line>
           </h2>
-          <Fade delay={0.2} className="mt-6 max-w-md text-lg font-light leading-relaxed text-blush/80">Kits montados por tipo de pele e para presentear. O pedido é pelo WhatsApp e a entrega é combinada com você.</Fade>
+          <Fade delay={0.2} className="mt-6 max-w-md text-lg leading-relaxed text-blush/80">Kits montados por tipo de pele e para presentear. O pedido é pelo WhatsApp e a entrega é combinada com você.</Fade>
         </div>
         <div className="flex gap-3">
           <button onClick={() => passo(-1)} aria-label="Kit anterior" className="flex h-14 w-14 items-center justify-center rounded-full border border-blush/30 transition-colors hover:border-ouro hover:bg-ouro hover:text-tinta"><ArrowLeft size={20} /></button>
@@ -323,7 +323,7 @@ export function ProdutosChamada() {
               <p className="display mt-3 text-center text-6xl text-vinho">{brl(k.preco)}</p>
               {cheio > k.preco && <p className="mt-1 text-center text-sm text-taupe">de <span className="line-through">{brl(cheio)}</span></p>}
               <h3 className="display mt-8 border-t border-vinho/15 pt-6 text-3xl text-vinho">{k.nome}</h3>
-              <ul className="mt-4 flex-1 space-y-2 text-[15px] text-tinta/85">
+              <ul className="mt-4 flex-1 space-y-2 text-base text-tinta/85">
                 {k.itens.map((it) => <li key={it} className="flex gap-3"><span aria-hidden="true" className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-ouro" />{it}</li>)}
               </ul>
               <a href={wa(`Olá! Vi no site e tenho interesse no ${k.nome} (${brl(k.preco)}). Pode me passar mais informações?`)} target="_blank" rel="noopener noreferrer"
