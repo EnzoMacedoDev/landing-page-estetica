@@ -25,7 +25,7 @@ function KitCard({ k }) {
     <article className="flex flex-col rounded-[1.75rem] bg-porcelana p-8">
       <p className="flex items-center gap-2 text-sm text-taupe"><Gift size={16} strokeWidth={1.6} />{k.nota}</p>
       <h3 className="display mt-3 text-3xl text-vinho">{k.nome}</h3>
-      <ul className="mt-5 flex-1 space-y-2 border-t border-vinho/15 pt-4 text-[15px] text-tinta/85">
+      <ul className="mt-5 flex-1 space-y-2 border-t border-vinho/15 pt-4 text-base text-tinta/85">
         {k.itens.map((i) => <li key={i} className="flex gap-3"><span aria-hidden="true" className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-ouro" />{i}</li>)}
       </ul>
       <div className="mt-6 flex items-baseline gap-3">
@@ -60,11 +60,11 @@ export default function Produtos() {
     <>
       <section className="bg-vinho text-blush">
         <div className="mx-auto max-w-7xl px-5 pb-16 pt-36 md:px-10 md:pb-20 md:pt-44">
-          <p className="hero-in mb-6 text-[15px] text-rose">Cuidado em casa</p>
+          <p className="hero-in mb-6 text-base text-rose">Cuidado em casa</p>
           <h1 className="hero-in display max-w-4xl text-[clamp(2.8rem,7vw,6.2rem)] leading-[.97]" style={{ animationDelay: '.12s' }}>
             Os produtos que continuam o cuidado.
           </h1>
-          <p className="hero-in mt-8 max-w-xl text-lg font-light leading-relaxed text-blush/80" style={{ animationDelay: '.28s' }}>
+          <p className="hero-in mt-8 max-w-xl text-lg leading-relaxed text-blush/80" style={{ animationDelay: '.28s' }}>
             Dermocosméticos selecionados para a rotina em casa. Na dúvida sobre qual escolher, peça uma orientação: a indicação certa depende da sua pele.
           </p>
         </div>
@@ -104,7 +104,7 @@ export default function Produtos() {
         <div className="mx-auto grid max-w-7xl gap-10 md:grid-cols-2 md:px-5">
           <div>
             <h2 className="display text-4xl leading-tight md:text-5xl">Não sabe por onde começar?</h2>
-            <p className="mt-5 max-w-md text-lg font-light text-blush/80">Na avaliação de pele você sai com uma rotina indicada para o seu caso, com os produtos na ordem certa.</p>
+            <p className="mt-5 max-w-md text-lg text-blush/80">Na avaliação de pele você sai com uma rotina indicada para o seu caso, com os produtos na ordem certa.</p>
             <Btn href={wa('Olá! Gostaria de uma avaliação de pele para montar minha rotina de cuidados.')} tone="ouro" icon={MessageCircle} className="mt-8">Agendar avaliação</Btn>
           </div>
           <div className="space-y-4 self-end text-sm text-blush/60 md:text-right">

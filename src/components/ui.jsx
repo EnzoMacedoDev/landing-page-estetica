@@ -9,7 +9,7 @@ const TONS = {
 export function Btn({ href, children, tone = 'vinho', className = '', icon: Icon }) {
   return (
     <a href={href} target="_blank" rel="noopener noreferrer"
-       className={`inline-flex items-center gap-3 rounded-full px-8 py-4 text-[15px] font-medium tracking-wide transition-colors duration-300 active:scale-[.98] ${TONS[tone]} ${className}`}>
+       className={`inline-flex items-center gap-3 rounded-full px-8 py-4 text-base font-medium tracking-wide transition-colors duration-300 active:scale-[.98] ${TONS[tone]} ${className}`}>
       {Icon && <Icon size={18} strokeWidth={1.6} />}
       {children}
     </a>

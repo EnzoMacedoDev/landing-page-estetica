@@ -124,7 +124,7 @@ export function Selo({ className = '' }) {
        className={`group relative flex h-32 w-32 items-center justify-center rounded-full bg-ouro text-tinta shadow-[0_20px_50px_-20px_rgba(0,0,0,.6)] transition-transform duration-500 hover:scale-105 md:h-40 md:w-40 ${className}`}>
       <svg viewBox="0 0 100 100" className="spin absolute inset-0 h-full w-full" aria-hidden="true">
         <defs><path id="circ" d="M50 50m-37 0a37 37 0 1 1 74 0a37 37 0 1 1-74 0" /></defs>
-        <text fontSize="9.4" letterSpacing="1.2" fill="currentColor" fontFamily="Jost"><textPath href="#circ">{txt}</textPath></text>
+        <text fontSize="8.6" fill="currentColor" fontFamily="DM Sans"><textPath href="#circ" textLength="230" lengthAdjust="spacing">{txt}</textPath></text>
       </svg>
       <MessageCircle size={26} strokeWidth={1.4} className="transition-transform duration-500 group-hover:rotate-12" />
     </a>
