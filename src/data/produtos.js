@@ -56,7 +56,7 @@ export const PRODUTOS = [
 const KITS_BASE = [
   { nome: 'Kit Acne completo', foto: '/produtos/kit-acne.webp', nota: 'Para pele oleosa e com acne',
     itens: ['Sabonete antiacne 130ml', 'Sérum antiacne', 'Gel antioleosidade 30g', 'Fluido finalizador Antioleosidade FPS 50'] },
-  { nome: 'Kit Sensível completo', foto: '/produtos/kit-sensivel.webp', nota: 'Para pele sensível',
+  { nome: 'Kit Pele Sensível', foto: '/produtos/kit-sensivel.webp', nota: 'Para pele sensível',
     itens: ['Sabonete Peles sensíveis 130ml', 'Hidratante peles sensíveis 30g', 'Água micelar 200ml'] },
   { nome: 'Kit Anti-idade premium', foto: '/produtos/kit-anti-idade.webp', nota: 'Rotina anti-idade',
     itens: ['Reverse AH 30g', 'Peptídeo bioestimulador', 'Hyaluronic com cor FPS 50'] },
